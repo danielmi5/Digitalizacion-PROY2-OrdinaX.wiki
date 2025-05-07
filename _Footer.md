@@ -1,0 +1,116 @@
+## 🧠 Tabla de Contenidos
+
+- [Requisitos](#requisitos)
+- [Estructura del Proyecto](#estructura-del-proyecto)
+- [Instalación](#instalación)
+- [Uso](#uso)
+- [Configuración](#configuración)
+- [Logs](#logs)
+- [Página de documentación](#página de documentación)
+
+## ✅ Requisitos
+
+- Python 3.x
+- Módulos estándar de Python:
+  - `os`, `shutil`, `datetime`, `time`, `re`, `logging`
+
+## 🗂 Estructura del Proyecto
+
+```
+src/
+│
+├── main.py              # Script principal que realiza la clasificación
+├── config.py            # Archivo de configuración
+└── registro_actividad.txt  # Archivo de logs generado automáticamente
+```
+
+
+## Instalación
+
+1. Clona el repositorio o descarga directamente los archivos main.py y config.py:
+
+```bash
+git clone https://github.com/tuusuario/organizador-archivos.git
+cd organizador-archivos
+```
+
+2. Asegúrate de tener Python instalado:
+
+```bash
+python --version
+```
+
+## Configuración
+
+El archivo `config.py` permite personalizar todos los aspectos del script:
+
+### Rutas y ejecución:
+
+```python
+RUTA_ORIGEN = "prueba"
+CLASIFICAR_AUTOMATICO = False
+TIEMPO_ENTRE_CADA_CLASIFICACION = 86400  # 24 horas
+```
+
+### Criterios de clasificación:
+
+```python
+ORDEN_CLASIFICACION = ["tipo", "fecha", "patron"]
+```
+
+### Clasificación por nombre (patrones):
+
+```python
+PATRONES = {
+    "msi": "msi",
+    "python": "py",
+}
+```
+
+### Clasificación por tipo (extensiones):
+
+```python
+TIPOS_DE_ARCHIVOS = {
+    "documentos": [".pdf", ".txt", ".docx"],
+    "imagenes": [".jpg", ".png", ".gif"],
+    ...
+}
+```
+
+## Uso
+
+Puedes ejecutar el script de dos maneras:
+
+### 1. Modo manual (una sola clasificación):
+
+```bash
+python main.py
+```
+
+### 2. Modo automático (clasifica cada cierto tiempo):
+
+Edita en `config.py`:
+
+```python
+CLASIFICAR_AUTOMATICO = True
+```
+
+Y luego ejecuta:
+
+```bash
+python main.py
+```
+
+## Logs
+
+El script genera un archivo de log en `src/registro_actividad.txt` con información detallada de cada ejecución:
+
+- Archivos movidos
+- Carpetas creadas
+- Errores encontrados
+- Tiempos y fechas
+
+## Página de documentación
+
+Si quieres saber más sobre como funcionan las funciones con descripcciones más detalladas, puede es ir a [Página de Documentación](https://github.com/danielmi5/Digitalizacion-PROY2-OrdinaX/wiki)
+
