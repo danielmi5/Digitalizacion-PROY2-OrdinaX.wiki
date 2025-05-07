@@ -1,0 +1,24 @@
+# Wiki de OrdinaX 
+Aquí encontrarás todo lo necesario para entender cómo funciona el proyecto por dentro, cómo se ha ido construyendo con el tiempo y cómo puedes contribuir si te interesa participar en su desarrollo.
+
+## 📘 Documentación
+
+Si quieres comprender cómo funciona OrdinaX a nivel técnico -> Sección de [Documentación]()
+
+Encontrarás explicaciones detalladas sobre los distintos módulos y componentes del proyecto, incluyendo las funciones principales, sus parámetros, dependencias, arquitectura general y convenciones de desarrollo. Ya sea que estés pensando en contribuir directamente al código, en reutilizar partes del sistema, o simplemente en aprender cómo está hecho, esta documentación es tu recurso principal.
+
+También encontrarás instrucciones para montar el entorno de desarrollo, ejecutar pruebas, y entender cómo fluye la lógica a lo largo del sistema.
+
+
+## 📜 Devlog
+
+En [Devlog](./Devlog.md) registramos todo lo que va ocurriendo a lo largo de la construcción del proyecto.
+
+Aquí documentamos los avances, es un espacio tanto técnico como reflexivo, pensado para ofrecer una visión honesta del proceso creativo y de desarrollo que hay detrás de OrdinaX.
+
+## 🙌 Gracias por tu interés
+
+Gracias por tomarte el tiempo de visitar esta wiki. Nos alegra que quieras conocer más sobre 🚀 **[Nombre del Proyecto]**, y esperamos que encuentres aquí la información que necesitas.
+
+Si tienes ideas, sugerencias o quieres contribuir de alguna forma, ¡eres más que bienvenido! Explora, aprende, y si el proyecto te inspira, no dudes en sumarte.
+
