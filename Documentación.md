@@ -1,18 +1,10 @@
 ## Contenidos
 
-- [Requisitos](#requisitos)
 - [Estructura del Proyecto](#estructura-del-proyecto)
 - [Instalación](#instalación)
 - [Uso](#uso)
 - [Configuración](#configuración)
 - [Logs](#logs)
-- [Página de documentación](#página de documentación)
-
-## Requisitos
-
-- Python 3.x
-- Módulos estándar de Python:
-  - `os`, `shutil`, `datetime`, `time`, `re`, `logging`
 
 ## Estructura del Proyecto
 
@@ -34,18 +26,17 @@ git clone https://github.com/tuusuario/organizador-archivos.git
 cd organizador-archivos
 ```
 
-2. Asegúrate de tener Python instalado:
-
-```bash
-python --version
-```
+2. Asegúrate de cumplir estos requisitos: 
+* Python 3.x
+* Módulos estándar de Python:
+  > `os`, `shutil`, `datetime`, `time`, `re`, `logging`
 
 ## Configuración
 
 El archivo `config.py` permite personalizar todos los aspectos del script:
 
 ### Rutas y ejecución:
-
+La ruta en la que se hace la clasificación, si quiere que se clasifique automáticamente y el tiempo en el que se ejecuta (Por defecto 24h).
 ```python
 RUTA_ORIGEN = "prueba"
 CLASIFICAR_AUTOMATICO = False
@@ -53,7 +44,7 @@ TIEMPO_ENTRE_CADA_CLASIFICACION = 86400  # 24 horas
 ```
 
 ### Criterios de clasificación:
-
+El orden en el que se ejecuta la clasificación (1: Por tipo, 2: Por fecha, 3: Por patrón)
 ```python
 ORDEN_CLASIFICACION = ["tipo", "fecha", "patron"]
 ```
@@ -82,14 +73,14 @@ TIPOS_DE_ARCHIVOS = {
 Puedes ejecutar el script de dos maneras:
 
 ### 1. Modo manual (una sola clasificación):
-
+Debes ejecutar manualmente el script:
 ```bash
 python main.py
 ```
 
 ### 2. Modo automático (clasifica cada cierto tiempo):
 
-Cambia a True la opción en `config.py` y si también puedes cambiar cuanta diferecnia de tiempo hay entre cada ejecución a tus preferencias.
+Cambia a True la opción en `config.py` y además, también puedes cambiar cuanta diferecnia de tiempo hay entre cada ejecución, a tus preferencias.
 
 ```python
 CLASIFICAR_AUTOMATICO = True
@@ -107,6 +98,4 @@ El script genera un archivo de log en `src/registro_actividad.txt` con informaci
 - Errores encontrados
 - Tiempos y fechas
 
-## Página de documentación
 
-Si quieres saber más sobre como funcionan las funciones con descripcciones más detalladas, puede es ir a [Página de Documentación](https://github.com/danielmi5/Digitalizacion-PROY2-OrdinaX/wiki)
