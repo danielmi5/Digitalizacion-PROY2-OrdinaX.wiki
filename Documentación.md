@@ -1,4 +1,4 @@
-## 🧠 Tabla de Contenidos
+## Contenidos
 
 - [Requisitos](#requisitos)
 - [Estructura del Proyecto](#estructura-del-proyecto)
@@ -8,13 +8,13 @@
 - [Logs](#logs)
 - [Página de documentación](#página de documentación)
 
-## ✅ Requisitos
+## Requisitos
 
 - Python 3.x
 - Módulos estándar de Python:
   - `os`, `shutil`, `datetime`, `time`, `re`, `logging`
 
-## 🗂 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 src/
