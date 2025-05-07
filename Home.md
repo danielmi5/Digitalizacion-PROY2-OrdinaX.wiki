@@ -20,5 +20,4 @@ Aquí documentamos los avances, es un espacio tanto técnico como reflexivo, pen
 
 Gracias por tomarte el tiempo de visitar esta wiki. Nos alegra que quieras conocer más sobre 🚀 **[Nombre del Proyecto]**, y esperamos que encuentres aquí la información que necesitas.
 
-Si tienes ideas, sugerencias o quieres contribuir de alguna forma, ¡eres más que bienvenido! Explora, aprende, y si el proyecto te inspira, no dudes en sumarte.
 
