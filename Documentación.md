@@ -50,7 +50,7 @@ ORDEN_CLASIFICACION = ["tipo", "fecha", "patron"]
 ```
 
 ### Clasificación por nombre (patrones):
-
+También existe la posibilidad de añadir patrones personalizados de clasificación. La posibilidad de clasificar por nombre, colocando como clave: el nombre de la carpeta; y como valor: el nombre que debe tener el archivo. 
 ```python
 PATRONES = {
     "msi": "msi",
@@ -59,7 +59,7 @@ PATRONES = {
 ```
 
 ### Clasificación por tipo (extensiones):
-
+Siguiendo la misma estructura que la anterior, pero mediante extensiones.
 ```python
 TIPOS_DE_ARCHIVOS = {
     "documentos": [".pdf", ".txt", ".docx"],
@@ -91,7 +91,7 @@ Y luego ejecuta el script.
 
 ## Logs
 
-El script genera un archivo de log en `src/registro_actividad.txt` con información detallada de cada ejecución:
+El script genera un archivo de log en `registro_actividad.txt` con información detallada de cada ejecución:
 
 - Archivos movidos
 - Carpetas creadas
