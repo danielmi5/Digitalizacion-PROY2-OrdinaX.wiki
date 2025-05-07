@@ -89,17 +89,14 @@ python main.py
 
 ### 2. Modo automático (clasifica cada cierto tiempo):
 
-Edita en `config.py`:
+Cambia a True la opción en `config.py` y si también puedes cambiar cuanta diferecnia de tiempo hay entre cada ejecución a tus preferencias.
 
 ```python
 CLASIFICAR_AUTOMATICO = True
+TIEMPO_ENTRE_CADA_CLASIFICACION = 86400  # En segundos - 24 horas
 ```
 
-Y luego ejecuta:
-
-```bash
-python main.py
-```
+Y luego ejecuta el script.
 
 ## Logs
 
