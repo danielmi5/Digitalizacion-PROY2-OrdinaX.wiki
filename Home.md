@@ -17,6 +17,6 @@ Aquí documentamos los avances, es un espacio tanto técnico como reflexivo, pen
 
 ## 🙌 Gracias por tu interés
 
-Gracias por tomarte el tiempo de visitar esta wiki. Nos alegra que quieras conocer más sobre 🚀 **[Nombre del Proyecto]**, y esperamos que encuentres aquí la información que necesitas.
+Gracias por tomarte el tiempo de visitar esta wiki. Nos alegra que quieras conocer más sobre OrdinaX, y esperamos que encuentres aquí la información que necesitas.
 
 
