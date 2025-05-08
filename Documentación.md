@@ -74,11 +74,16 @@ Puedes ejecutar el script de dos maneras:
 
 ### 1. Modo manual (una sola clasificación):
 Debes ejecutar manualmente el script:
-```bash
+Windows
+```
 python main.py
 ```
+```bash
+python3 main.py
+```
+O en Linux/macOs
 
-### 2. Modo automático (clasifica cada cierto tiempo):
+### 2. Modo automático (clasifica cada cierto tiempo) desde el script:
 
 Cambia a True la opción en `config.py` y además, también puedes cambiar cuanta diferecnia de tiempo hay entre cada ejecución, a tus preferencias.
 
@@ -88,6 +93,10 @@ TIEMPO_ENTRE_CADA_CLASIFICACION = 86400  # En segundos - 24 horas
 ```
 
 Y luego ejecuta el script.
+
+### 3. Modo automático mediante un programador de tareas
+
+Para realizar esto sigue la [GUIA](https://github.com/danielmi5/Digitalizacion-PROY2-OrdinaX/blob/main/GUIA.md) propuesta para diferentes sistemas operativos.
 
 ## Logs
 
