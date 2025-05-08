@@ -78,10 +78,11 @@ Windows
 ```
 python main.py
 ```
+O en Linux/macOs
 ```bash
 python3 main.py
 ```
-O en Linux/macOs
+
 
 ### 2. Modo automático (clasifica cada cierto tiempo) desde el script:
 
