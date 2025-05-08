@@ -11,7 +11,7 @@ Para saber más sobre como funcionan las funciones con descripcciones más detal
 
 ## Devlog
 
-En [Devlog](./Devlog.md) registramos todo lo que va ocurriendo a lo largo de la construcción del proyecto.
+En [Devlog](https://github.com/danielmi5/Digitalizacion-PROY2-OrdinaX/wiki/Devlog) registramos todo lo que va ocurriendo a lo largo de la construcción del proyecto.
 
 Aquí documentamos los avances, es un espacio pensado para ofrecer una visión de como ha sido la creación y el desarrollo que hay detrás de OrdinaX.
 
